@@ -1,0 +1,37 @@
+
+body {
+    background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%);
+}
+.card {
+    border-radius: 18px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+}
+h1, h2 {
+    color: #2a3d66;
+    font-weight: 700;
+}
+.table th {
+    background: #2a3d66 !important;
+    color: #fff !important;
+}
+.table td, .table th {
+    vertical-align: middle;
+}
+.btn-primary {
+    background: #2a3d66;
+    border: none;
+}
+.btn-success {
+    background: #4bb543;
+    border: none;
+}
+.form-label {
+    font-weight: 600;
+    color: #2a3d66;
+}
+input, select, textarea {
+    border-radius: 8px !important;
+}
+.badge.bg-secondary {
+    background: #b0b8c1 !important;
+}
